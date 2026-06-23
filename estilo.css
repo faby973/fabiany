@@ -1,0 +1,19 @@
+* {
+    margin: 0;
+    padding : 0;
+}
+
+
+cabecalho {
+    padding : 15xp 25xp
+
+}
+  
+.cartao {
+    widtw: 260px;
+    height: 200px;
+}
+
+.cartao-frente, .cartao-verso{
+    width: 100%;
+}
